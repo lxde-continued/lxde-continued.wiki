@@ -2,7 +2,7 @@ The new versioning scheme is: `X.Y.Z.R`.
 
 Where:
 
-* `X` is incremented on major changes. It is decided more on subjective reasons that formal ones.
+* `X` is incremented on major changes. It is decided more on subjective reasons than formal ones.
 * `Y` is incremented for feature branches. New features are added, API extended etc.
 * `Z` is incremented for bug-fix branches.
 * `R` is used in 2 ways:
